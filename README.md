@@ -79,6 +79,20 @@ Pada konfigurasi laptop ini, nested VT-x baru berjalan setelah fitur virtualisas
 3. Hilangkan centang `Virtual Machine Platform` dan `Windows Subsystem for Linux`.
 4. Jangan restart dulu.
 
+**Nonaktifkan Virtualization-Based Security (VBS) melalui Registry:**
+
+1. Tekan `Windows + R`.
+2. Jalankan `regedit`.
+3. Buka lokasi berikut:
+
+```text
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\DeviceGuard
+```
+
+4. Cari DWORD bernama `EnableVirtualizationBasedSecurity`.
+5. Ubah `Value data` menjadi `0`.
+6. Klik OK. Jangan restart dulu.
+
 **Cegah hypervisor Windows berjalan saat boot:**
 
 1. Klik kanan Start → Terminal (Admin).
@@ -1425,6 +1439,20 @@ bcdedit /set hypervisorlaunchtype auto
 ```
 
 3. Jangan restart dulu.
+
+**Aktifkan kembali Virtualization-Based Security (VBS) melalui Registry**
+
+1. Tekan `Windows + R`.
+2. Jalankan `regedit`.
+3. Buka lokasi berikut:
+
+```text
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\DeviceGuard
+```
+
+4. Cari DWORD bernama `EnableVirtualizationBasedSecurity`.
+5. Ubah `Value data` menjadi `1`.
+6. Klik OK. Jangan restart dulu.
 
 **Aktifkan kembali fitur virtualisasi Windows**
 
