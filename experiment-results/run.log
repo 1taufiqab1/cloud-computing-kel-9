@@ -1,0 +1,680 @@
+==========================================
+LUKS STORAGE PERFORMANCE EXPERIMENT
+Folder hasil: /root/experiment-results
+Total pengujian: 80 runs
+==========================================
+
+[1] Memeriksa Ubuntu, FIO, storage, dan ruang kosong...
+ubuntu-io-test
+fio-3.41
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vdb        3.9G  1.1M  3.7G   1% /mnt/BIASA
+/dev/vdc        3.9G  1.1M  3.7G   1% /mnt/LUKS
+
+[2] Menyiapkan file kerja...
+
+Menyiapkan Storage A...
+Storage A selesai.
+
+Menyiapkan Storage B...
+Storage B selesai.
+
+[3] Memulai benchmark...
+Total run: 80
+
+######## WORKLOAD: seqread ########
+
+==========================================
+RUN: A_seqread_r01 | Seed: 1
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqread_r01
+FIO selesai: A_seqread_r01
+Selesai: A_seqread_r01
+
+==========================================
+RUN: B_seqread_r01 | Seed: 1
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqread_r01
+FIO selesai: B_seqread_r01
+Selesai: B_seqread_r01
+
+==========================================
+RUN: B_seqread_r02 | Seed: 2
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqread_r02
+FIO selesai: B_seqread_r02
+Selesai: B_seqread_r02
+
+==========================================
+RUN: A_seqread_r02 | Seed: 2
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqread_r02
+FIO selesai: A_seqread_r02
+Selesai: A_seqread_r02
+
+==========================================
+RUN: A_seqread_r03 | Seed: 3
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqread_r03
+FIO selesai: A_seqread_r03
+Selesai: A_seqread_r03
+
+==========================================
+RUN: B_seqread_r03 | Seed: 3
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqread_r03
+FIO selesai: B_seqread_r03
+Selesai: B_seqread_r03
+
+==========================================
+RUN: B_seqread_r04 | Seed: 4
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqread_r04
+FIO selesai: B_seqread_r04
+Selesai: B_seqread_r04
+
+==========================================
+RUN: A_seqread_r04 | Seed: 4
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqread_r04
+FIO selesai: A_seqread_r04
+Selesai: A_seqread_r04
+
+==========================================
+RUN: A_seqread_r05 | Seed: 5
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqread_r05
+FIO selesai: A_seqread_r05
+Selesai: A_seqread_r05
+
+==========================================
+RUN: B_seqread_r05 | Seed: 5
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqread_r05
+FIO selesai: B_seqread_r05
+Selesai: B_seqread_r05
+
+==========================================
+RUN: B_seqread_r06 | Seed: 6
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqread_r06
+FIO selesai: B_seqread_r06
+Selesai: B_seqread_r06
+
+==========================================
+RUN: A_seqread_r06 | Seed: 6
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqread_r06
+FIO selesai: A_seqread_r06
+Selesai: A_seqread_r06
+
+==========================================
+RUN: A_seqread_r07 | Seed: 7
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqread_r07
+FIO selesai: A_seqread_r07
+Selesai: A_seqread_r07
+
+==========================================
+RUN: B_seqread_r07 | Seed: 7
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqread_r07
+FIO selesai: B_seqread_r07
+Selesai: B_seqread_r07
+
+==========================================
+RUN: B_seqread_r08 | Seed: 8
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqread_r08
+FIO selesai: B_seqread_r08
+Selesai: B_seqread_r08
+
+==========================================
+RUN: A_seqread_r08 | Seed: 8
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqread_r08
+FIO selesai: A_seqread_r08
+Selesai: A_seqread_r08
+
+==========================================
+RUN: A_seqread_r09 | Seed: 9
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqread_r09
+FIO selesai: A_seqread_r09
+Selesai: A_seqread_r09
+
+==========================================
+RUN: B_seqread_r09 | Seed: 9
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqread_r09
+FIO selesai: B_seqread_r09
+Selesai: B_seqread_r09
+
+==========================================
+RUN: B_seqread_r10 | Seed: 10
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqread_r10
+FIO selesai: B_seqread_r10
+Selesai: B_seqread_r10
+
+==========================================
+RUN: A_seqread_r10 | Seed: 10
+RW: read | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqread_r10
+FIO selesai: A_seqread_r10
+Selesai: A_seqread_r10
+Jeda 30 detik...
+
+######## WORKLOAD: seqwrite ########
+
+==========================================
+RUN: A_seqwrite_r01 | Seed: 1
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqwrite_r01
+FIO selesai: A_seqwrite_r01
+Selesai: A_seqwrite_r01
+
+==========================================
+RUN: B_seqwrite_r01 | Seed: 1
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqwrite_r01
+FIO selesai: B_seqwrite_r01
+Selesai: B_seqwrite_r01
+
+==========================================
+RUN: B_seqwrite_r02 | Seed: 2
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqwrite_r02
+FIO selesai: B_seqwrite_r02
+Selesai: B_seqwrite_r02
+
+==========================================
+RUN: A_seqwrite_r02 | Seed: 2
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqwrite_r02
+FIO selesai: A_seqwrite_r02
+Selesai: A_seqwrite_r02
+
+==========================================
+RUN: A_seqwrite_r03 | Seed: 3
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqwrite_r03
+FIO selesai: A_seqwrite_r03
+Selesai: A_seqwrite_r03
+
+==========================================
+RUN: B_seqwrite_r03 | Seed: 3
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqwrite_r03
+FIO selesai: B_seqwrite_r03
+Selesai: B_seqwrite_r03
+
+==========================================
+RUN: B_seqwrite_r04 | Seed: 4
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqwrite_r04
+FIO selesai: B_seqwrite_r04
+Selesai: B_seqwrite_r04
+
+==========================================
+RUN: A_seqwrite_r04 | Seed: 4
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqwrite_r04
+FIO selesai: A_seqwrite_r04
+Selesai: A_seqwrite_r04
+
+==========================================
+RUN: A_seqwrite_r05 | Seed: 5
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqwrite_r05
+FIO selesai: A_seqwrite_r05
+Selesai: A_seqwrite_r05
+
+==========================================
+RUN: B_seqwrite_r05 | Seed: 5
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqwrite_r05
+FIO selesai: B_seqwrite_r05
+Selesai: B_seqwrite_r05
+
+==========================================
+RUN: B_seqwrite_r06 | Seed: 6
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqwrite_r06
+FIO selesai: B_seqwrite_r06
+Selesai: B_seqwrite_r06
+
+==========================================
+RUN: A_seqwrite_r06 | Seed: 6
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqwrite_r06
+FIO selesai: A_seqwrite_r06
+Selesai: A_seqwrite_r06
+
+==========================================
+RUN: A_seqwrite_r07 | Seed: 7
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqwrite_r07
+FIO selesai: A_seqwrite_r07
+Selesai: A_seqwrite_r07
+
+==========================================
+RUN: B_seqwrite_r07 | Seed: 7
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqwrite_r07
+FIO selesai: B_seqwrite_r07
+Selesai: B_seqwrite_r07
+
+==========================================
+RUN: B_seqwrite_r08 | Seed: 8
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqwrite_r08
+FIO selesai: B_seqwrite_r08
+Selesai: B_seqwrite_r08
+
+==========================================
+RUN: A_seqwrite_r08 | Seed: 8
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqwrite_r08
+FIO selesai: A_seqwrite_r08
+Selesai: A_seqwrite_r08
+
+==========================================
+RUN: A_seqwrite_r09 | Seed: 9
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqwrite_r09
+FIO selesai: A_seqwrite_r09
+Selesai: A_seqwrite_r09
+
+==========================================
+RUN: B_seqwrite_r09 | Seed: 9
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqwrite_r09
+FIO selesai: B_seqwrite_r09
+Selesai: B_seqwrite_r09
+
+==========================================
+RUN: B_seqwrite_r10 | Seed: 10
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: B_seqwrite_r10
+FIO selesai: B_seqwrite_r10
+Selesai: B_seqwrite_r10
+
+==========================================
+RUN: A_seqwrite_r10 | Seed: 10
+RW: write | BS: 1M | QD: 16
+==========================================
+Menjalankan FIO: A_seqwrite_r10
+FIO selesai: A_seqwrite_r10
+Selesai: A_seqwrite_r10
+Jeda 30 detik...
+
+######## WORKLOAD: randread ########
+
+==========================================
+RUN: A_randread_r01 | Seed: 1
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randread_r01
+FIO selesai: A_randread_r01
+Selesai: A_randread_r01
+
+==========================================
+RUN: B_randread_r01 | Seed: 1
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randread_r01
+FIO selesai: B_randread_r01
+Selesai: B_randread_r01
+
+==========================================
+RUN: B_randread_r02 | Seed: 2
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randread_r02
+FIO selesai: B_randread_r02
+Selesai: B_randread_r02
+
+==========================================
+RUN: A_randread_r02 | Seed: 2
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randread_r02
+FIO selesai: A_randread_r02
+Selesai: A_randread_r02
+
+==========================================
+RUN: A_randread_r03 | Seed: 3
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randread_r03
+FIO selesai: A_randread_r03
+Selesai: A_randread_r03
+
+==========================================
+RUN: B_randread_r03 | Seed: 3
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randread_r03
+FIO selesai: B_randread_r03
+Selesai: B_randread_r03
+
+==========================================
+RUN: B_randread_r04 | Seed: 4
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randread_r04
+FIO selesai: B_randread_r04
+Selesai: B_randread_r04
+
+==========================================
+RUN: A_randread_r04 | Seed: 4
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randread_r04
+FIO selesai: A_randread_r04
+Selesai: A_randread_r04
+
+==========================================
+RUN: A_randread_r05 | Seed: 5
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randread_r05
+FIO selesai: A_randread_r05
+Selesai: A_randread_r05
+
+==========================================
+RUN: B_randread_r05 | Seed: 5
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randread_r05
+FIO selesai: B_randread_r05
+Selesai: B_randread_r05
+
+==========================================
+RUN: B_randread_r06 | Seed: 6
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randread_r06
+FIO selesai: B_randread_r06
+Selesai: B_randread_r06
+
+==========================================
+RUN: A_randread_r06 | Seed: 6
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randread_r06
+FIO selesai: A_randread_r06
+Selesai: A_randread_r06
+
+==========================================
+RUN: A_randread_r07 | Seed: 7
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randread_r07
+FIO selesai: A_randread_r07
+Selesai: A_randread_r07
+
+==========================================
+RUN: B_randread_r07 | Seed: 7
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randread_r07
+FIO selesai: B_randread_r07
+Selesai: B_randread_r07
+
+==========================================
+RUN: B_randread_r08 | Seed: 8
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randread_r08
+FIO selesai: B_randread_r08
+Selesai: B_randread_r08
+
+==========================================
+RUN: A_randread_r08 | Seed: 8
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randread_r08
+FIO selesai: A_randread_r08
+Selesai: A_randread_r08
+
+==========================================
+RUN: A_randread_r09 | Seed: 9
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randread_r09
+FIO selesai: A_randread_r09
+Selesai: A_randread_r09
+
+==========================================
+RUN: B_randread_r09 | Seed: 9
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randread_r09
+FIO selesai: B_randread_r09
+Selesai: B_randread_r09
+
+==========================================
+RUN: B_randread_r10 | Seed: 10
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randread_r10
+FIO selesai: B_randread_r10
+Selesai: B_randread_r10
+
+==========================================
+RUN: A_randread_r10 | Seed: 10
+RW: randread | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randread_r10
+FIO selesai: A_randread_r10
+Selesai: A_randread_r10
+Jeda 30 detik...
+
+######## WORKLOAD: randwrite ########
+
+==========================================
+RUN: A_randwrite_r01 | Seed: 1
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randwrite_r01
+FIO selesai: A_randwrite_r01
+Selesai: A_randwrite_r01
+
+==========================================
+RUN: B_randwrite_r01 | Seed: 1
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randwrite_r01
+FIO selesai: B_randwrite_r01
+Selesai: B_randwrite_r01
+
+==========================================
+RUN: B_randwrite_r02 | Seed: 2
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randwrite_r02
+FIO selesai: B_randwrite_r02
+Selesai: B_randwrite_r02
+
+==========================================
+RUN: A_randwrite_r02 | Seed: 2
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randwrite_r02
+FIO selesai: A_randwrite_r02
+Selesai: A_randwrite_r02
+
+==========================================
+RUN: A_randwrite_r03 | Seed: 3
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randwrite_r03
+FIO selesai: A_randwrite_r03
+Selesai: A_randwrite_r03
+
+==========================================
+RUN: B_randwrite_r03 | Seed: 3
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randwrite_r03
+FIO selesai: B_randwrite_r03
+Selesai: B_randwrite_r03
+
+==========================================
+RUN: B_randwrite_r04 | Seed: 4
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randwrite_r04
+FIO selesai: B_randwrite_r04
+Selesai: B_randwrite_r04
+
+==========================================
+RUN: A_randwrite_r04 | Seed: 4
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randwrite_r04
+FIO selesai: A_randwrite_r04
+Selesai: A_randwrite_r04
+
+==========================================
+RUN: A_randwrite_r05 | Seed: 5
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randwrite_r05
+FIO selesai: A_randwrite_r05
+Selesai: A_randwrite_r05
+
+==========================================
+RUN: B_randwrite_r05 | Seed: 5
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randwrite_r05
+FIO selesai: B_randwrite_r05
+Selesai: B_randwrite_r05
+
+==========================================
+RUN: B_randwrite_r06 | Seed: 6
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randwrite_r06
+FIO selesai: B_randwrite_r06
+Selesai: B_randwrite_r06
+
+==========================================
+RUN: A_randwrite_r06 | Seed: 6
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randwrite_r06
+FIO selesai: A_randwrite_r06
+Selesai: A_randwrite_r06
+
+==========================================
+RUN: A_randwrite_r07 | Seed: 7
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randwrite_r07
+FIO selesai: A_randwrite_r07
+Selesai: A_randwrite_r07
+
+==========================================
+RUN: B_randwrite_r07 | Seed: 7
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randwrite_r07
+FIO selesai: B_randwrite_r07
+Selesai: B_randwrite_r07
+
+==========================================
+RUN: B_randwrite_r08 | Seed: 8
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randwrite_r08
+FIO selesai: B_randwrite_r08
+Selesai: B_randwrite_r08
+
+==========================================
+RUN: A_randwrite_r08 | Seed: 8
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randwrite_r08
+FIO selesai: A_randwrite_r08
+Selesai: A_randwrite_r08
+
+==========================================
+RUN: A_randwrite_r09 | Seed: 9
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randwrite_r09
+FIO selesai: A_randwrite_r09
+Selesai: A_randwrite_r09
+
+==========================================
+RUN: B_randwrite_r09 | Seed: 9
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randwrite_r09
+FIO selesai: B_randwrite_r09
+Selesai: B_randwrite_r09
+
+==========================================
+RUN: B_randwrite_r10 | Seed: 10
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: B_randwrite_r10
+FIO selesai: B_randwrite_r10
+Selesai: B_randwrite_r10
+
+==========================================
+RUN: A_randwrite_r10 | Seed: 10
+RW: randwrite | BS: 4k | QD: 32
+==========================================
+Menjalankan FIO: A_randwrite_r10
+FIO selesai: A_randwrite_r10
+Selesai: A_randwrite_r10
+
+==========================================
+BENCHMARK SELESAI
+==========================================
+Total run: 80
+Folder hasil: /root/experiment-results
