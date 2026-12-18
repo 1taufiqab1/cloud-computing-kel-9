@@ -1,4 +1,11 @@
-# Alur Eksperimen Cloud Computing Kelompok 9 Versi 2
+# Kelompok 9 - 2023E
+- Mohammad Mujib Nur Rohman (23051204157)
+- M. Iqbal Fikri Fadhlurrahman (23051204171)
+- Taufiq Abdullah (23051204175)
+- Muhammad Faizun Karim (23051204178)
+- Much. Joufan Zuhud Alfahmi (23051204202)
+
+## Alur Eksperimen Cloud Computing Kelompok 9 Versi 2
 
 ## Ringkasan konfigurasi
 
